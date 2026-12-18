@@ -1,91 +1,73 @@
-# 👋 Hi, I'm Érica Marques
+<h1 align="center">👋 Hi, I'm Érica Marques</h1>
 
-\<p align="center">
-&#x20; 💻 Junior Developer | 📊 Data Analysis | 🔐 Cybersecurity
-\</p>
+<h3 align="center">
+<img src="https://img.shields.io/badge/Junior%20Developer-00BFFF?style=for-the-badge" /> |  <img src="https://img.shields.io/badge/Data%20Analysis-00C853?style=for-the-badge" /> |
+  <img src="https://img.shields.io/badge/Cybersecurity-A970FF?style=for-the-badge" />
+</h3>
 
-\<p align="center">
-&#x20; Driven by curiosity and a strong interest in software development, data analysis and cybersecurity.
-\</p>
-
----
-
-### 💡 About Me
-
-I'm an early-career technology professional passionate about solving problems through code, exploring new technologies and continuously learning.
-
-With a background in Electrical and Computer Engineering, intensive programming training at 42 Porto, and data analysis and cybersecurity certifications, I'm building a multidisciplinary technical foundation.
-
-My experience includes **C, Python, SQL, Shell Script, Linux, data analysis and cybersecurity fundamentals**.
-
-I'm currently looking for **full-time opportunities**, particularly in:
-
-- **Software Development:** C, Python, automation, backend and scripting.
-- **Data Analysis:** SQL, Power BI, Pandas, Azure and data visualization.
-- **Cybersecurity:** Security fundamentals, Linux security, network security, threat detection and security automation.
-
-I'm particularly interested in junior roles, trainee programs and opportunities that offer technical mentoring and professional development.
+<h4 align="center">
+Driven by curiosity and a strong interest in software development, data analysis and cybersecurity.
+</h4>
 
 ---
 
-### 🔐 Cybersecurity
+<h2> 💡 About Me </h2>
+I'm an early-career technology professional passionate about problem-solving, exploring new technologies and continuous learning.
 
-I'm currently expanding my knowledge and developing practical skills in cybersecurity.
+With a background in Electrical and Computer Engineering, intensive programming training at 42 Porto, and certifications in data analysis and cybersecurity, I'm developing a multidisciplinary technical skill set.
 
-My areas of interest include:
+I'm interested in applying technology to solve problems, build solutions and work with data while continuously expanding my knowledge.
 
-- Linux System Security
-- Network Security
-- Security Monitoring and Log Analysis
-- Threat Detection and Analysis
-- Vulnerability Assessment
-- Security Automation with Python
-- SOC Operations and SIEM
+I'm currently seeking **full-time opportunities**, particularly in:
 
-**Certifications:**
+- 💻 **Software Development:** C, Python, automation, backend development and scripting.
+- 📊 **Data Analysis:** SQL, Power BI, Pandas, Azure and data visualization.
+- 🔐 **Cybersecurity:** Security fundamentals, Linux and network security, threat detection and security automation.
 
-- Google Cybersecurity Professional Certificate
-
-**Currently exploring:** Practical cybersecurity labs, security tools and hands-on projects to strengthen my technical portfolio.
+ 
+I'm particularly interested in **junior roles, trainee programs and opportunities that offer technical mentoring, hands-on learning and professional development.**
 
 ---
 
-### 📚 Education & Training
+<h2> 📚 Education & Training </h2>
 
-- 🎓 **Electrical and Computer Engineering** — University of Coimbra
-- 💻 **42 Porto Piscine** — Intensive programming training in C, Git and Shell
+- 🎓 **42Porto Piscine** — Intensive programming training in C, Git and Shell
 - 📊 **Data Analyst Bootcamp** — Alex The Analyst (SQL, Power BI, Pandas and Azure)
 - 🔐 **Google Cybersecurity Professional Certificate** — Coursera
 
 ---
 
-### 🔧 Technical Skills & Tools
+<h2> 🔧 Technical Skills & Tools </h2>
 
-**Programming & Automation**
+<h3> 🔵Programming & Development </h3>
 
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 
+<h3> 🟢Data Analysis </h3>
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-00C853?style=for-the-badge)
 
-\
+<h3> 🟣Cybersecurity </h3>
 
-
-**Data Analysis**
-
-
-\
-
-
-**Cybersecurity & Systems**
-
-
-\
-
-
-###
+![Linux Security](https://img.shields.io/badge/Linux_Security-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Network Security](https://img.shields.io/badge/Network_Security-0078D4?style=for-the-badge)
+![Threat Detection](https://img.shields.io/badge/Threat_Detection-A970FF?style=for-the-badge)
+![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability_Assessment-8E44AD?style=for-the-badge)
+![SIEM](https://img.shields.io/badge/SIEM-6A1B9A?style=for-the-badge)
+![IDS](https://img.shields.io/badge/IDS-5E35B1?style=for-the-badge)
+![Security Fundamentals](https://img.shields.io/badge/Security_Fundamentals-A970FF?style=for-the-badge)
 
 ---
 
-### 📂 Projects
+<h2> 📂 Projects </h2>
 
 - Programming projects from 42 Porto
 - Data Analysis projects
@@ -93,7 +75,7 @@ My areas of interest include:
 
 ---
 
-### 🌍 Career Opportunities
+<h2> 🌍 Career Opportunities </h2>
 
 Open to international opportunities across Europe, particularly in Italy and Portugal.
 
@@ -101,7 +83,13 @@ Interested in junior technical roles, trainee programs and opportunities to grow
 
 ---
 
-### 📫 Contact
+<h2> 🎓 Certifications </h2>
+
+<img width="220" alt="google-cybersecurity-professional-certificate-v-2" src="https://github.com/user-attachments/assets/1f9cb65c-ee7b-4f79-98b0-5c28ba3efaad" />
+
+---
+
+<h2> 📫 Contact </h2>
 
 - 📧 Email: [ericat2m@gmail.com](mailto\:ericat2m@gmail.com)
 - 📍 Portugal
@@ -109,4 +97,4 @@ Interested in junior technical roles, trainee programs and opportunities to grow
 
 ---
 
-\<p align="center">   ✨ Always learning, building and exploring new technologies. ✨ \</p>
+<h3 align="center">   ✨ Always learning, building and exploring new technologies. ✨ </h3>
